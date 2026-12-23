@@ -11,7 +11,7 @@
 
 <p align="justify">
 <h3 align="justify">
-My name is Danilo Antonello Renzo, and I hold a PhD in Civil and Industrial Engineering. I have approximately ten years of academic and research experience in mechanical engineering, materials, and artificial intelligence applications in materials science.
+My name is Danilo Antonello Renzo, and I hold a Ph.D. in Civil and Industrial Engineering. I have approximately ten years of academic and research experience in mechanical engineering, materials, and artificial intelligence applications in materials science.
   
 During my PhD, I conducted experimental research on the multiaxial fatigue characterization of additively manufactured components, while also contributing to the development of numerical models for fatigue life prediction.
 
