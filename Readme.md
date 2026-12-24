@@ -12,7 +12,7 @@
 <p align="justify">
 <h3 align="justify">
 My name is Danilo Antonello Renzo, and I hold a Ph.D. in Civil and Industrial Engineering. I have approximately ten years of academic and research experience in mechanical engineering, materials, and artificial intelligence applications in materials science.
-  
+</p>
 During my PhD, I conducted experimental research on the multiaxial fatigue characterization of additive-manufactured components, while also contributing to the development of numerical models for multiaxial fatigue life prediction.
 </p>
 From May 2024 to April 2026, I worked as a Postdoctoral Researcher at Sapienza University of Rome. My research activities focused on developing advanced methodologies for dataset preparation, explainable artificial intelligence (XAI), and machine learning model validation, with particular emphasis on data-driven approaches to materials characterization and structural integrity. </h3>
